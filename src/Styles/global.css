@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+
+.nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    flex-direction: row;
+    height: 75px;
+    background-color: black;
+    color: white;
+    margin-bottom: 10px;
+}
+.right{
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    width: 50%;
+}
+.left{
+    width: 30%;;
+}
+.middel{
+    width: 30%;
+}
